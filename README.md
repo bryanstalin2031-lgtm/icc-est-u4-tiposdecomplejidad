@@ -38,6 +38,7 @@
 #### *El uso de bucles anidados multiplica las iteraciones ($n \times n$).
 #### *Es ineficiente para grandes volúmenes de datos debido al crecimiento acelerado del tiempo.
 #### *Realiza comparaciones de todos contra todos.
+### **4. Complejidad O(log n) – Logarítmica**
 ### **Nombre del archivo:**
 `ComplejidadLogaritmica.java`
 ### **Definición:**
