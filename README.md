@@ -1,3 +1,59 @@
+# **SECCIÓN 1 — Investigación Teórica.**
+## **1. ¿Qué es la Teoría de la Complejidad?**
+#### La Teoría de la Complejidad Computacional es una rama de la informática que se encarga de clasificar los problemas según su dificultad inherente y los recursos necesarios para resolverlos. En lugar de analizar un programa específico, estudia cuánto tiempo y memoria requiere un algoritmo a medida que el tamaño de la entrada ($n$) crece.
+#### ***Analogía:** Supongamos que tenemos que organizar nuestra biblioteca. Si tenemos 10 libros, podemos hacerlo rápido. Si tenemos 1 millón, la estrategia que utilicemos determinará si terminamos en una tarde o en diez años. La complejidad mide ese "esfuerzo" extra por cada libro que añadimos.
+## **2. Eficiencia de Algoritmos**
+#### La eficiencia es la medida en que un algoritmo utiliza de forma óptima los recursos del sistema. Se divide en dos pilares:
+
+#### ***Coste Temporal:** Representa el tiempo que tarda un algoritmo en ejecutarse. No se mide en segundos (ya que esto depende del hardware), sino en el número de operaciones elementales realizadas en función del tamaño de la entrada.
+
+#### ***Coste Espacial:** Se refiere a la cantidad de memoria (RAM) que el algoritmo consume durante su ejecución e ncluye tanto el espacio para las variables de entrada como el espacio auxiliar utilizado por estructuras de datos temporales.
+
+
+## **3. Factores de Tiempo de Ejecución**
+#### **Factores Propios (Inherentes):** Son factores que dependen directamente de cómo fue diseñado el algoritmo:
+
+#### ***Estructura del algoritmo:** Bucles anidados, recursividad o saltos condicionales.
+
+#### ***Tamaño de los datos de entrada (n):** A mayor volumen de datos, mayor trabajo.
+
+#### **Factores Circunstanciales (Externos):** Son elementos que varían según el entorno y no dependen del código:
+
+#### ***Hardware:** Velocidad del procesador, tipo de memoria RAM.
+
+#### ***Software de base:** El lenguaje de programación (C++ es usualmente más rápido que Python), el compilador o el sistema operativo.
+
+#### ***Carga del sistema:** Otros procesos ejecutándose simultáneamente.
+
+#### **Análisis Teórico vs. Experimental:**
+
+#### ***Análisis Teórico:** Se realiza matemáticamente antes de programar y permite predecir el comportamiento del algoritmo de forma universal, sin importar la computadora.
+
+#### ***Análisis Experimental:** Consiste en programar el algoritmo y medir su tiempo real con un cronómetro (benchmarking). Es útil para validar la teoría, pero depende totalmente del hardware utilizado.
+
+## **4. Notación Big O**
+#### **¿Qué es?**
+#### La notación Big O es un lenguaje matemático que describe el límite superior del tiempo de ejecución. Representa el "peor escenario" posible:
+#### *Nos garantiza que el algoritmo nunca tardará más de lo que indica esta cota.
+#### **Escenarios de Análisis:**
+#### ***Peor caso (Worst Case):** El tiempo máximo que puede tardar. Es el más importante en ingeniería porque garantiza fiabilidad.
+#### ***Mejor caso (Best Case):** El tiempo mínimo bajo condiciones ideales (ej. buscar un número y que sea el primero de la lista).
+#### ***Caso promedio (Average Case):** El tiempo esperado tras muchas ejecuciones con datos aleatorios.
+#### Big O (O), Omega (Ω), Theta (Θ):
+
+#### ***(Cota Superior) O.:** El algoritmo es "como máximo" tan lento como esto (Techo)
+
+#### ***Ω(Cota Inferior):** El algoritmo es "como mínimo" tan rápido como esto (Suelo)
+
+#### ***Θ(Cota Ajustada):** El algoritmo se comporta exactamente de esta manera. Es el promedio ideal cuando el techo y el suelo coinciden.
+
+## **5. Categorías de Complejidad Comunes**
+![Descripció de la captura](assets/captura.png)
+#### ***$O(1)$ - Constante:** El tiempo de ejecución no cambia sin importar si le das 1 o 1,000,000 de datos. Ejemplo: Acceder a un elemento de un array por su índice.
+#### ***$O(\log n)$ - Logarítmica:** El problema se divide a la mitad en cada paso. Es extremadamente eficiente. Ejemplo: Búsqueda binaria.
+#### ***$O(n)$ - Lineal:** El tiempo crece de forma proporcional al número de datos. Ejemplo: Recorrer una lista con un solo bucle for.
+#### ***$O(n \log n)$ - Casi lineal:** Típico de algoritmos de ordenamiento eficientes como Merge Sort. Es el estándar de oro para procesar grandes volúmenes de datos.
+#### ***$O(n^2)$ - Cuadrática:** El tiempo crece al cuadrado. Suele ocurrir cuando tienes bucles anidados. Ejemplo: Ordenamiento Burbuja o Selección.
 # **SECCIÓN 2 — Ejemplos de Complejidad en Java**
 ## **1. Complejidad O(1) – Constante**
 ### **Nombre del archivo:**
@@ -9,7 +65,7 @@
 ### **Código de Ejemplo:**
 ![Descripció de la captura](assets/capconstante.png)
 ### **Explicación del por qué tiene esa complejidad:**
-#### *El núnero de operaciones es fijo y no cambia.
+#### *El número de operaciones es fijo y no cambia.
 #### *No depende del tamaño de la entrada de datos.
 #### *Siempre se ejecutan las mismas instrucciones independientemente de $n$.
 ## **2. Complejidad O($n$) – Lineal**
