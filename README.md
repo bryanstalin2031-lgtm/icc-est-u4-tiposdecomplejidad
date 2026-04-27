@@ -12,7 +12,7 @@
 #### *El núnero de operaciones es fijo y no cambia.
 #### *No depende del tamaño de la entrada de datos.
 #### *Siempre se ejecutan las mismas instrucciones independientemente de $n$.
-### **2. Complejidad O(n) – Lineal**
+## **2. Complejidad O($n$) – Lineal**
 ### **Nombre del archivo:**
 `ComplejidadLineal.java`
 ### **Definición:**
@@ -25,7 +25,7 @@
 #### *El algoritmo recorre cada uno de los elementos de la estructura.
 #### *Si el arreglo tiene 100 elementos, el bucle se ejecuta 100 veces.
 #### *Existe una relación directa uno a uno entre datos y tiempo.
-### **3. Complejidad O($n²$) – Cuadrática**
+## **3. Complejidad O($n²$) – Cuadrática**
 ### **Nombre del archivo:**
 `ComplejidadCuadratica.java`
 ### **Definición:** 
@@ -38,7 +38,7 @@
 #### *El uso de bucles anidados multiplica las iteraciones ($n \times n$).
 #### *Es ineficiente para grandes volúmenes de datos debido al crecimiento acelerado del tiempo.
 #### *Realiza comparaciones de todos contra todos.
-### **4. Complejidad O(log n) – Logarítmica**
+## **4. Complejidad O($log n$) – Logarítmica**
 ### **Nombre del archivo:**
 `ComplejidadLogaritmica.java`
 ### **Definición:**
@@ -51,7 +51,7 @@
 #### *No visita todos los elementos, solo los necesarios para reducir el rango.
 #### *El número de pasos se basa en cuántas veces puedes dividir $n$ entre 2.
 #### *Es extremadamente eficiente para arreglos muy grandes y ordenados.
-### **5. Complejidad O($n log n$) – N log N**
+## **5. Complejidad O($n log n$) – N log N**
 ### **Nombre del archivo:**
 `ComplejidadNLogN.java`
 ### **Definición:**
